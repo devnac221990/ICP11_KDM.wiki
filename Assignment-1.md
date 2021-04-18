@@ -62,7 +62,7 @@
 ### 6. We give the input size of the data which is 784 and encoding size of 64.
 ### 7. Create autoencoder and use ReLU activation functions. We create constants for our input size and our encoding size and reduce our input from 784 -> 512 -> 256 -> 128 -> 64, for encoder path followed by expanding it it back up 64 -> 128 -> 256 -> 512 -> 784, for decoder path.
 ### 8. We train the model and then make the prediction First we build and train the model. Then we use the ADAM optimizer and mean squared error loss (the Euclidean distance/loss) between the input and reconstruction. Now we encode and decode the test set to see how well model is performing.
-###9. We visualize the results.
+### 9. We visualize the results.
 ## CNN model
 ### 10. Each image in the MNIST dataset is 28x28 and contains a centred, grayscale digit. Our CNN will take an image and output one of 10 possible classes (one for each digit).
 ### 11. We import all the necessary libraries.
