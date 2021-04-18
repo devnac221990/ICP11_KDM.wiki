@@ -6,6 +6,6 @@
 
 ## Question: b)	Describe the Data set
 
-The CIFAR-10 dataset (Canadian Institute For Advanced Research) is a collection of images that are commonly used to train machine learning and computer vision algorithms. It is one of the most widely used datasets for machine learning research. The CIFAR-10 dataset contains 60,000 32x32 color images in 10 different classes.The 10 different classes represent airplanes, cars, birds, cats, deer, dogs, frogs, horses, ships, and trucks. There are 6,000 images of each class.
+### The CIFAR-10 dataset (Canadian Institute For Advanced Research) is a collection of images that are commonly used to train machine learning and computer vision algorithms. It is one of the most widely used datasets for machine learning research. The CIFAR-10 dataset contains 60,000 32x32 color images in 10 different classes.The 10 different classes represent airplanes, cars, birds, cats, deer, dogs, frogs, horses, ships, and trucks. There are 6,000 images of each class.
 
-This dataset is used in Deep Learning for testing models of Image Classification. It has 60,000 colour images comprising 10 different classes. The image size is 32x32 and the dataset has 50,000 training images and 10,000 test images.
+### This dataset is used in Deep Learning for testing models of Image Classification. It has 60,000 colour images comprising 10 different classes. The image size is 32x32 and the dataset has 50,000 training images and 10,000 test images.
