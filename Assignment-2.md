@@ -32,7 +32,7 @@
 
 ### Part 6: The CNN model will be created for cifar10 dataset which is 32*32 and contains a RGB color scheme. Before we begin, we’ll normalize the image pixel values from [0, 255] to [-0.5, 0.5]. This will make our network easier to train (using smaller, centered values usually leads to better results). We’ll also reshape each image from (32, 32, 3) because Keras requires the third dimension. (3 stands for color scheme, which is grey RGB in this case).
 
-![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/6.%20CNN%20mnist.JPG?raw=true)
+![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/cifar10%20dataset/7.%20step%207%20cifar%2010%20image.JPG?raw=true)
 
 ### Part 7: Compile the model.Keras model is either built using the Sequential class, which represents a linear stack of layers, or the functional Model class, which is more customizable. We’ll be using the simpler Sequential model, since our CNN will be a linear stack of layers. The num_filters, filter_size, and pool_size are the variables that we set the hyperparameters for our CNN.
 14. The output Softmax layer has 10 nodes, one for each class.
