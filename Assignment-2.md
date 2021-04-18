@@ -20,7 +20,7 @@
 
 ![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/cifar10%20dataset/3.%20step%203.JPG?raw=true)
 ![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/cifar10%20dataset/4.%20step%204.JPG?raw=true)
-![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/cifar10%20dataset/5.%20step%205%20decoder.JPG?raw=true)
+
 
 ### Part 4: Prediction on the test images
 
@@ -34,11 +34,7 @@
 
 ![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/cifar10%20dataset/7.%20step%207%20cifar%2010%20image.JPG?raw=true)
 
-### Part 7: Compile the model.Keras model is either built using the Sequential class, which represents a linear stack of layers, or the functional Model class, which is more customizable. We’ll be using the simpler Sequential model, since our CNN will be a linear stack of layers. The num_filters, filter_size, and pool_size are the variables that we set the hyperparameters for our CNN. The output Softmax layer has 10 nodes, one for each class.
-
-![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/cifar10%20dataset/7.%20step%207%20cifar%2010%20image.JPG?raw=true)
-
-### Part 8: Train the model for 30 epochs
+### Part 7: Compile the model.Keras model is either built using the Sequential class, which represents a linear stack of layers, or the functional Model class, which is more customizable. We’ll be using the simpler Sequential model, since our CNN will be a linear stack of layers. The num_filters, filter_size, and pool_size are the variables that we set the hyperparameters for our CNN. The output Softmax layer has 10 nodes, one for each class. Train the model for 20 epochs
 
 ![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/cifar10%20dataset/8.%20step%208%20model%20sequential.JPG?raw=true)
 ![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/cifar10%20dataset/9.%20step%209%20model%20summary.JPG?raw=true)
