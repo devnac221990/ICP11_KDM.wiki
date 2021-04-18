@@ -12,7 +12,7 @@
 
 ![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/cifar10%20dataset/1.%20step%201.JPG?raw=true)
 
-### Part 2: Create an encoder with input size of 784 and encoding size of 64. The autoencoder created will reduce the input from 3072 -> 1536 -> 768 -> 384 -> 128 and expand it back to  128 -> 384 -> 784 -> 1536 -> 3072.
+### Part 2: Create an encoder with input size of 3072 and encoding size of 128. The autoencoder created will reduce the input from 3072 -> 1536 -> 768 -> 384 -> 128 and expand it back to  128 -> 384 -> 784 -> 1536 -> 3072.
 
 ![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/cifar10%20dataset/2.%20step%202.JPG?raw=true)
 
