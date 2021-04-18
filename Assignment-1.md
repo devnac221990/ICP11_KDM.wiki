@@ -17,39 +17,40 @@ Screenshots of code and Data Analysis Tasks:
 
 Part 1: Loading the mnist dataset and creating a training and testing split into 80:20 ratio. Downloading the source code and reviews.csv file from the link provided in the ICP document. Run the provided source code and mount the google drive in google colab. The dataset used is an mnist dataset consisiting of handwritten digits. Training set of 60000 samples and a test set of 10000 samples.
 
-https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/1.%20load%20dataset%20train%20and%20test.JPG?raw=true
+![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/1.%20load%20dataset%20train%20and%20test.JPG?raw=true)
 
 Part 2: Create an encoder with input size of 784 and encoding size of 64. The autoencoder created will reduce the input from 784 -> 512 -> 256 -> 128 -> 64 and expand it back to 64 -> 128 -> 256 -> 512 -> 784.
 
-https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/2.%20create%20encoder.JPG?raw=true
+![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/2.%20create%20encoder.JPG?raw=true)
 
-Part 3: Train the model and make a prediction
+Part 3: Train the model and make a prediction. We train the model and then make the prediction First we build and train the model. Then we use the ADAM optimizer and mean squared error loss (the Euclidean distance/loss) between the input and reconstruction. Now we encode and decode the test set to see how well model is performing.
 
-https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/3.%20train%20the%20model.JPG?raw=true
+![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/3.%20train%20the%20model.JPG?raw=true)
 
-Part 4: Prediction on the test iomages
+Part 4: Prediction on the test images
 
-https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/4.%20decoder.JPG?raw=true
+![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/4.%20decoder.JPG?raw=true)
 
 Part 5: Visualize the results
 
-https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/5.%20visualize.JPG?raw=true
+![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/5.%20visualize.JPG?raw=true)
 
-Part 6: The CNN model will be created for mnist dataset which is 28*28 and contains a grayscale digit. 
+Part 6: The CNN model will be created for mnist dataset which is 28*28 and contains a grayscale digit. Before we begin, we’ll normalize the image pixel values from [0, 255] to [-0.5, 0.5]. This will make our network easier to train (using smaller, centered values usually leads to better results). We’ll also reshape each image from (28, 28) to (28, 28, 1) because Keras requires the third dimension. (1 stands for color scheme, which is grey scale in this case).
 
-https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/6.%20CNN%20mnist.JPG?raw=true
+![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/6.%20CNN%20mnist.JPG?raw=true)
 
-Part 7: Compile the model
+Part 7: Compile the model.Keras model is either built using the Sequential class, which represents a linear stack of layers, or the functional Model class, which is more customizable. We’ll be using the simpler Sequential model, since our CNN will be a linear stack of layers. The num_filters, filter_size, and pool_size are the variables that we set the hyperparameters for our CNN.
+14. The output Softmax layer has 10 nodes, one for each class.
 
-https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/7.%20compile%20model.JPG?raw=true
+![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/7.%20compile%20model.JPG?raw=true)
 
-Part 8: Train the model
+Part 8: Train the model for 30 epochs
 
-https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/8.%20train%20the%20model.JPG?raw=true
+![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/8.%20train%20the%20model.JPG?raw=true)
 
-Part 9: Make a prediction using the model
+Part 9: Make a prediction using the model.
 
-https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/9.%20prediction.JPG?raw=true
+![Alt text](https://github.com/devnac221990/ICP11_KDM/blob/main/Screenshots/mnist%20dataset/9.%20prediction.JPG?raw=true)
 
 ## Question: ICP description of the task you were performing.
 
