@@ -20,6 +20,12 @@
 ## Question: a) accuracy of the model
 
 ## ICP description of the task you were performing.
+### Keras model is either built using the Sequential class, which represents a linear stack of layers, or the functional Model class, which is more customizable. We’ll be using the simpler Sequential model, since our CNN will be a linear stack of layers. The num_filters, filter_size, and pool_size are the variables that we set the hyperparameters for our CNN.
+### The output Softmax layer has 10 nodes, one for each class.
+### The loss function. Since we’re using a Softmax output layer, we’ll use the Cross-Entropy loss. Keras distinguishes between binary_crossentropy (2 classes) and categorical_crossentropy (>2 classes), so we’ll use the latter.
+### Keras expects the training targets to be 10-dimensional vectors, since there are 10 nodes in our Softmax output layer. Our train_labels and test_labels arrays contain single integers representing the class for each image For example:  2 would become [0, 0, 1, 0, 0, 0, 0, 0, 0, 0] (it’s zero-indexed)
+### We train the CNN model for 20 epochs. After training, we predict the images classes for the first five images.
+### Finally we print the models prediction and check the predictions with the real images which are same in our result.
 
 ## The accuracy of the model is 70.3%
 
